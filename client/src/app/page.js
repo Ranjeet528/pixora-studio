@@ -12,7 +12,7 @@ import {
   FolderOpen, Search, ArrowLeft, Pencil, Plus,
 } from "lucide-react";
 
-const API = "http://localhost:8001";
+const API = process.env.NEXT_PUBLIC_API_URL || "http://localhost:8001";
 const COUNT_PRESETS = [1, 5, 10, 20, 50, 100];
 const PRESET_SIZES = ["500", "800", "1000", "1080", "1254", "2000"];
 

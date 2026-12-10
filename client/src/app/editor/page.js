@@ -27,7 +27,7 @@ import {
   ZoomOut,
 } from "lucide-react";
 
-const API = "http://localhost:8001";
+const API = process.env.NEXT_PUBLIC_API_URL || "http://localhost:8001";
 
 const ZOOM_LEVELS = [1, 1.5, 2, 3, 4];
 const BRUSH_PRESETS = [10, 30, 60, 120];
