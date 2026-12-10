@@ -24,3 +24,17 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* Pixora AI Generation Scanning Animation */
+.pixora-scan-line {
+  animation: pixoraScan 2.2s ease-in-out infinite;
+}
+
+@keyframes pixoraScan {
+  0% {
+    top: -35%;
+  }
+  100% {
+    top: 110%;
+  }
+}

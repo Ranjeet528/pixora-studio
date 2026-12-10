@@ -1,0 +1,18 @@
+# Python virtual environment
+venv/
+
+# Environment secrets
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Original and processed product images
+uploads/
+
+# Backup files
+*.backup
+
+# Test files
+.pytest_cache/
